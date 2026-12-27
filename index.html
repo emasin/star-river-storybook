@@ -1,9 +1,18 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="UTF-8"/>
+<script>
+  function followOldLink(){
+    if(/^#[a-d]-[a-z]+\/(?:v\d+\/)?\d+(?:\/p\d+)?\/?$/.test(location.hash)){
+      location.replace('./review/'+location.hash)
+    }
+  }
+  followOldLink()
+  addEventListener('hashchange',followOldLink)
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>별을 파는 도시 · 어린 흑마법사의 모험</title>
 <meta name="description" content="빈 편지를 들고 떠난 어린 흑마법사와 네 동료의 모험. 스물일곱 장의 이야기와 삽화 도감."/>
-<link rel="icon" href="./art/mage-original.png">
+<link rel="icon" href="./art/mage-original.png?v=40892dc1a309">
 <link rel="preload" as="image" href="./art/cover.webp">
-<link rel="stylesheet" href="./reader.css?v=54698a280e23" />
-</head><body><div id="story"></div><script src="./reader.js?v=05eaf559e11f"></script></body></html>
+<link rel="stylesheet" href="./reader.css?v=3a1a5b483b07"/>
+</head><body><div id="story"></div><script src="./reader.js?v=0890ecbff163"></script></body></html>
